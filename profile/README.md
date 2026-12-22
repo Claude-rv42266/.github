@@ -8,7 +8,7 @@
 
 ✅ 100M—1000M专线独享！
 
-✅ 机场VPN、YouTube、推特、静态IP、动态IP、官方网址：https://ip7.cc
+✅ YouTube、推特、静态IP、动态IP、官方网址：https://ip7.cc
 
 ✅ ❌ ✅ ❌ ✅ ❌ 
 
